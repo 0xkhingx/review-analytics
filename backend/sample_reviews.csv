@@ -1,0 +1,203 @@
+source,external_id,author,text,rating,created_at
+demo,ext-0,user-0,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-1,user-1,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-2,user-2,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-3,user-3,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-4,user-4,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-5,user-5,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-6,user-6,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-7,user-7,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-8,user-8,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-9,user-9,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-10,user-10,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-11,user-11,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-12,user-12,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-13,user-13,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-14,user-14,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-15,user-15,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-16,user-16,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-17,user-17,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-18,user-18,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-19,user-19,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-20,user-20,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-21,user-21,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-22,user-22,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-23,user-23,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-24,user-24,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-25,user-25,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-26,user-26,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-27,user-27,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-28,user-28,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-29,user-29,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-30,user-30,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-31,user-31,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-32,user-32,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-33,user-33,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-34,user-34,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-35,user-35,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-36,user-36,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-37,user-37,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-38,user-38,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-39,user-39,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-40,user-40,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-41,user-41,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-42,user-42,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-43,user-43,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-44,user-44,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-45,user-45,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-46,user-46,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-47,user-47,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-48,user-48,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-49,user-49,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-50,user-50,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-51,user-51,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-52,user-52,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-53,user-53,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-54,user-54,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-55,user-55,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-56,user-56,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-57,user-57,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-58,user-58,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-59,user-59,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-60,user-60,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-61,user-61,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-62,user-62,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-63,user-63,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-64,user-64,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-65,user-65,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-66,user-66,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-67,user-67,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-68,user-68,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-69,user-69,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-70,user-70,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-71,user-71,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-72,user-72,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-73,user-73,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-74,user-74,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-75,user-75,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-76,user-76,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-77,user-77,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-78,user-78,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-79,user-79,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-80,user-80,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-81,user-81,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-82,user-82,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-83,user-83,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-84,user-84,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-85,user-85,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-86,user-86,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-87,user-87,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-88,user-88,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-89,user-89,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-90,user-90,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-91,user-91,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-92,user-92,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-93,user-93,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-94,user-94,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-95,user-95,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-96,user-96,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-97,user-97,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-98,user-98,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-99,user-99,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-100,user-100,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-101,user-101,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-102,user-102,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-103,user-103,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-104,user-104,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-105,user-105,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-106,user-106,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-107,user-107,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-108,user-108,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-109,user-109,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-110,user-110,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-111,user-111,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-112,user-112,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-113,user-113,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-114,user-114,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-115,user-115,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-116,user-116,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-117,user-117,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-118,user-118,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-119,user-119,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-120,user-120,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-121,user-121,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-122,user-122,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-123,user-123,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-124,user-124,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-125,user-125,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-126,user-126,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-127,user-127,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-128,user-128,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-129,user-129,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-130,user-130,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-131,user-131,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-132,user-132,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-133,user-133,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-134,user-134,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-135,user-135,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-136,user-136,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-137,user-137,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-138,user-138,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-139,user-139,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-140,user-140,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-141,user-141,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-142,user-142,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-143,user-143,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-144,user-144,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-145,user-145,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-146,user-146,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-147,user-147,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-148,user-148,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-149,user-149,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-150,user-150,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-151,user-151,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-152,user-152,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-153,user-153,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-154,user-154,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-155,user-155,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-156,user-156,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-157,user-157,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-158,user-158,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-159,user-159,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-160,user-160,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-161,user-161,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-162,user-162,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-163,user-163,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-164,user-164,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-165,user-165,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-166,user-166,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-167,user-167,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-168,user-168,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-169,user-169,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-170,user-170,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-171,user-171,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-172,user-172,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-173,user-173,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-174,user-174,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-175,user-175,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-176,user-176,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-177,user-177,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-178,user-178,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-179,user-179,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-180,user-180,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-181,user-181,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-182,user-182,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-183,user-183,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-184,user-184,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-185,user-185,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-186,user-186,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-187,user-187,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-188,user-188,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-189,user-189,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-190,user-190,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,ext-191,user-191,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-192,user-192,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-193,user-193,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-194,user-194,"terrible, broken on arrival, awful support",1,2026-08-01T10:00:00
+demo,ext-195,user-195,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-196,user-196,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-197,user-197,"great support, very happy",5,2026-08-01T10:00:00
+demo,ext-198,user-198,"it was okay, nothing special",3,2026-08-01T10:00:00
+demo,ext-199,user-199,overpriced and slow delivery,2,2026-08-01T10:00:00
+demo,ext-1,dupe,"love it, amazing quality and fast delivery",5,2026-08-01T10:00:00
+demo,,bad-row,,NaN,not-a-date
