@@ -14,7 +14,7 @@
     "lucide-react": "^1.43.0",
     "next": "14.2.*",
     "postcss": "^8.5.28",
-    "react": "18.3.*",
+    "react": "19.2.*",
     "react-dom": "18.3.*",
     "recharts": "^3.10.1",
     "tailwind-merge": "^3.6.0",
