@@ -9,7 +9,7 @@ python-multipart==0.0.9
 rq>=1.16
 redis==5.0.*
 scikit-learn==1.5.*
-sentence-transformers>=2.7
+sentence-transformers>=6.0.1
 hdbscan>=0.8.33
 pandas>=2.2
 slowapi==0.1.9
